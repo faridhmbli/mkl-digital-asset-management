@@ -1,5 +1,7 @@
 # MKL Digital Asset Management (DAM) System
 
+**Live Site:** [https://mkldesain.id/](https://mkldesain.id/)
+
 A web-based **Digital Asset Management & Portfolio System** built for **MKL Desain Interior** using **PHP, MySQL, and Bootstrap**. Designed to automate image optimization, protect visual copyrights, and improve search visibility through Technical SEO.
 
 > **Intellectual Property:** Officially registered under **HKI (Hak Kekayaan Intelektual / Copyright)** — Direktorat Jenderal Kekayaan Intelektual (DJKI), 2026.
@@ -15,7 +17,7 @@ A web-based **Digital Asset Management & Portfolio System** built for **MKL Desa
 - **Backend:** PHP (MySQLi, GD Library)
 - **Database:** MySQL
 - **Frontend:** HTML5, CSS3, Bootstrap
-- **Environment:** Laragon / Apache / XAMPP
+- **Environment:** Apache / XAMPP / Laragon
 
 ## Project Structure
 ```text
